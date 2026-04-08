@@ -11,50 +11,50 @@
             /* Alkatib Logistics Theme - Dark Blue & Gold */
             --primary: 219 41% 15%; /* #172337 */
             --primary-foreground: 0 0% 100%;
-            
+
             --background: 219 30% 96%; /* #f5f7fa */
             --foreground: 219 41% 15%; /* #172337 */
-            
+
             --card: 0 0% 100%;
             --card-foreground: 219 41% 15%;
-            
+
             --popover: 0 0% 100%;
             --popover-foreground: 219 41% 15%;
-            
+
             --secondary: 0 0% 100%;
             --secondary-foreground: 219 41% 15%;
-            
+
             --muted: 219 20% 96%;
             --muted-foreground: 219 20% 40%;
-            
+
             --accent: 37 91% 55%; /* #f5a623 - Gold */
             --accent-foreground: 219 41% 15%;
-            
+
             --destructive: 0 84% 60%;
             --destructive-foreground: 0 0% 100%;
-            
+
             --border: 37 60% 85%;
             --input: 219 20% 90%;
             --ring: 37 91% 55%;
-            
+
             --radius: 0.75rem;
-            
+
             /* Custom colors */
             --text-gray: 219 20% 40%;
             --overlay: 219 41% 15% / 0.4;
             --glass: 0 0% 100% / 0.95;
-            
+
             /* Gradient */
             --gradient-warm: linear-gradient(135deg, hsl(219 41% 15%), hsl(219 41% 25%));
-            
+
             /* Badge colors */
             --badge-offer: 126 55% 28%;
             --badge-discount: 354 95% 35%;
             --badge-gold: 37 91% 55%;
-            
+
             /* WhatsApp */
             --whatsapp: 142 70% 49%;
-            
+
             /* Brand Colors */
             --brand-blue: #172337;
             --brand-gold: #f5a623;
@@ -145,39 +145,39 @@
 
         /* تنسيق النصوص بحسب الأحجام المطلوبة للهواتف */
         body, .text-body, p, li, .info-text {
-            font-size: 15px;    /* قاعدة 15 بكسل للشاشات الكبيرة */
+            font-size: 16px;    /* قاعدة 16 بكسل للشاشات الكبيرة */
             line-height: 1.6;
         }
 
         .text-small, .small-note, .meta, .footnote, .password-copy {
-            font-size: 13px;    /* 13 بكسل للنصوص الثانوية */
+            font-size: 14px;    /* 14 بكسل للنصوص الثانوية */
             line-height: 1.5;
         }
 
         .heading-md, .section-title, h3, .card-title {
-            font-size: 16px;    /* 16 بكسل للعناوين الفرعية */
+            font-size: 18px;    /* 18 بكسل للعناوين الفرعية */
             font-weight: 700;
             letter-spacing: -0.2px;
         }
 
         h2 {
-            font-size: 20px;
+            font-size: 22px;
             font-weight: 800;
             margin-bottom: 0.5rem;
             color: var(--brand-blue);
         }
 
         @media (max-width: 640px) {
-            body, .text-body, p, li, .info-text { font-size: 12px; }
-            .text-small, .small-note, .meta, .footnote, .password-copy { font-size: 11px; }
-            .heading-md, .section-title, h3, .card-title { font-size: 13px; }
-            h2 { font-size: 18px; }
+            body, .text-body, p, li, .info-text { font-size: 13px; }
+            .text-small, .small-note, .meta, .footnote, .password-copy { font-size: 12px; }
+            .heading-md, .section-title, h3, .card-title { font-size: 15px; }
+            h2 { font-size: 20px; }
 
             .actions-row {
                 gap: 8px;
             }
             .btn-pdf, .btn-copy-all {
-                font-size: 0.85rem;
+                font-size: 0.95rem;
                 padding: 8px 6px;
                 border-radius: 8px;
             }
@@ -217,7 +217,7 @@
         }
 
         .feature-item span:first-child {
-            font-size: 1.3rem;
+            font-size: 1.4rem;
         }
 
         /* بطاقات الروابط */
@@ -243,7 +243,7 @@
         }
 
         .link-label {
-            font-size: 12px;
+            font-size: 13px;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -253,7 +253,7 @@
         }
 
         .link-url {
-            font-size: 12px;
+            font-size: 13px;
             font-weight: 600;
             word-break: break-all;
             direction: ltr;
@@ -304,7 +304,7 @@
             background: hsl(var(--primary) / 0.1);
             border-radius: 40px;
             padding: 3px 10px;
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 600;
             color: hsl(var(--primary));
         }
@@ -346,7 +346,7 @@
             border: none;
             color: hsl(var(--primary-foreground));
             font-weight: 800;
-            font-size: 0.95rem;
+            font-size: 1.05rem;
             padding: 12px 10px;
             border-radius: var(--radius, 12px);
             cursor: pointer;
@@ -370,14 +370,14 @@
             text-align: center;
             border-top: 1px solid #e8ecf3;
             padding: 1rem 1.5rem;
-            font-size: 11px;
+            font-size: 12px;
             color: #172337;
             background: #f8f9fc;
         }
 
         /* كثافة بصرية محسّنة */
         .icon-em {
-            font-size: 1.25rem;
+            font-size: 1.35rem;
             margin-left: 4px;
         }
 
@@ -392,7 +392,7 @@
                 font-size: 1.3rem;
             }
             .link-url {
-                font-size: 11px;
+                font-size: 12px;
             }
             .section-title {
                 margin: 1rem 0 0.6rem 0;
@@ -436,7 +436,7 @@
             background: #fef8e7;
             border-radius: 14px;
             padding: 6px 10px;
-            font-size: 10px;
+            font-size: 11px;
             display: inline-flex;
             align-items: center;
             gap: 5px;
@@ -447,7 +447,7 @@
         @media (max-width: 480px) {
             .btn-pdf, .btn-copy-all {
                 gap: 8px;
-                font-size: 0.75rem;
+                font-size: 0.85rem;
                 padding: 8px 10px;
                 border-radius: 8px;
             }
@@ -462,7 +462,7 @@
             <img src="logo.png" alt="شعار الخطيب لوجيستك">
         </div>
         <h1>
-            📦 الخطيب لوجيستك 
+            📦 الخطيب لوجيستك
             <span>Alkatib Logistics</span>
             🚀
         </h1>
@@ -510,8 +510,8 @@
                 </div>
                 <br>
                 <div class="admin-pass" >
-                    <span style="font-weight:800; font-size:0.7rem; font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; ">🔑 كلمة السر : </span> <span   class="password-blur" id="adminPassword" onclick="this.classList.toggle('revealed')">khatib7798980456@</span> 
-                    <span style="font-size:10px; margin-right:8px;" class="badge-gold">انقر للعرض</span>
+                    <span style="font-weight:800; font-size:0.8rem; font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; ">🔑 كلمة السر : </span> <span   class="password-blur" id="adminPassword" onclick="this.classList.toggle('revealed')">khatib7798980456@</span>
+                    <span style="font-size:11px; margin-right:8px;" class="badge-gold">انقر للعرض</span>
                 </div>
             </div>
 
@@ -549,7 +549,7 @@
         <p style="font-weight: 500;">نتطلع لأن تكون هذه المنصة ركيزة أساسية في نجاحاتكم القادمة، ونحن مستعدون دائماً لتقديم أي استشارات تقنية إضافية.</p>
         <div style="margin: 1rem 0 0.5rem 0; background: #f0f3f7; border-radius: 28px; padding: 12px 16px; text-align: center;">
             <span>📢 مع خالص التحيات،</span><br />
-            <strong style="font-size:13px;">مكتب توطين للحلول البرمجية</strong>
+            <strong style="font-size:14px;">مكتب توطين للحلول البرمجية</strong>
         </div>
 
         <!-- أزرار الإجراءات -->
@@ -578,19 +578,19 @@
         // زر تحميل الوثيقة PDF: باستخدام الطباعة الذكية التي تحتفظ بجميع الروابط القابلة للنقر
         // المستعرضات الحديثة (Chrome, Edge) عند الطباعة كـ PDF تحافظ على الروابط التشعبية.
         const btn = document.getElementById('downloadPdfBtn');
-        
+
         if (btn) {
             btn.addEventListener('click', function(e) {
                 // قبل فتح الطباعة نضيف كلاس تحسيني للتأكد من إظهار الروابط بشكل كامل
                 // يمكن إضافة توجيه بسيط للمستخدم
                 const originalTitle = document.title;
                 document.title = "الخطيب لوجيستك - بيان تسليم المشروع";
-                
+
                 // نضيف رسالة إعلام اختيارية لكنها ستظهر في الطباعة لكنها لن تؤثر على الوظيفة
                 // نستخدم window.print لفتح مربع حوار الطباعة حيث يمكن للمستخدم اختيار "Save as PDF"
                 // وبهذه الطريقة كل الروابط المضمنة (href) ستصبح قابلة للنقر في ملف PDF الناتج.
                 window.print();
-                
+
                 // استعادة العنوان الأصلي (اختياري)
                 setTimeout(() => {
                     document.title = originalTitle;
@@ -660,6 +660,6 @@
 
     })();
 </script>
- 
+
 </body>
 </html>
