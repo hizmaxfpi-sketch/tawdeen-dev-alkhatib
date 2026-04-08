@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+    <title>الخطيب لوجيستك | بيان تسليم المنصة</title>
+    <!-- Google Fonts: دعم أنيق للغة العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Alkatib Logistics Theme - Dark Blue & Gold */
+            --primary: 219 41% 15%; /* #172337 */
+            --primary-foreground: 0 0% 100%;
+            
+            --background: 219 30% 96%; /* #f5f7fa */
+            --foreground: 219 41% 15%; /* #172337 */
+            
+            --card: 0 0% 100%;
+            --card-foreground: 219 41% 15%;
+            
+            --popover: 0 0% 100%;
+            --popover-foreground: 219 41% 15%;
+            
+            --secondary: 0 0% 100%;
+            --secondary-foreground: 219 41% 15%;
+            
+            --muted: 219 20% 96%;
+            --muted-foreground: 219 20% 40%;
+            
+            --accent: 37 91% 55%; /* #f5a623 - Gold */
+            --accent-foreground: 219 41% 15%;
+            
+            --destructive: 0 84% 60%;
+            --destructive-foreground: 0 0% 100%;
+            
+            --border: 37 60% 85%;
+            --input: 219 20% 90%;
+            --ring: 37 91% 55%;
+            
+            --radius: 0.75rem;
+            
+            /* Custom colors */
+            --text-gray: 219 20% 40%;
+            --overlay: 219 41% 15% / 0.4;
+            --glass: 0 0% 100% / 0.95;
+            
+            /* Gradient */
+            --gradient-warm: linear-gradient(135deg, hsl(219 41% 15%), hsl(219 41% 25%));
+            
+            /* Badge colors */
+            --badge-offer: 126 55% 28%;
+            --badge-discount: 354 95% 35%;
+            --badge-gold: 37 91% 55%;
+            
+            /* WhatsApp */
+            --whatsapp: 142 70% 49%;
+            
+            /* Brand Colors */
+            --brand-blue: #172337;
+            --brand-gold: #f5a623;
+            --brand-white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: hsl(var(--background));
+            font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            padding: 1.2rem;
+            color: hsl(var(--foreground));
+        }
+
+        /* الحاوية الرئيسية */
+        .document-card {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* رأس ذهبي */
+        .gold-header {
+            background: linear-gradient(135deg, #172337 0%, #1e2d47 50%, #172337 100%);
+            padding: 1.6rem 1.8rem;
+            text-align: center;
+            border-bottom: 4px solid #f5a623;
+        }
+
+        .gold-header h1 {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.3px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .gold-header h1 span {
+            background: rgba(245,166,35,0.2);
+            padding: 0 10px;
+            border-radius: 60px;
+            font-size: 1.4rem;
+            color: #f5a623;
+        }
+
+        .gold-header .sub {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #f5a623;
+            background: rgba(245,166,35,0.15);
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            margin-top: 10px;
+        }
+
+        .logo-container {
+            margin-bottom: 1rem;
+        }
+
+        .logo-container img {
+            max-height: 100px;
+            max-width: 200px;
+            object-fit: contain;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+            border-radius: 12px;
+        }
+
+        /* محتوى داخلي */
+        .content-padding {
+            padding: 1.8rem 1.5rem;
+        }
+
+        /* تنسيق النصوص بحسب الأحجام المطلوبة للهواتف */
+        body, .text-body, p, li, .info-text {
+            font-size: 15px;    /* قاعدة 15 بكسل للشاشات الكبيرة */
+            line-height: 1.6;
+        }
+
+        .text-small, .small-note, .meta, .footnote, .password-copy {
+            font-size: 13px;    /* 13 بكسل للنصوص الثانوية */
+            line-height: 1.5;
+        }
+
+        .heading-md, .section-title, h3, .card-title {
+            font-size: 16px;    /* 16 بكسل للعناوين الفرعية */
+            font-weight: 700;
+            letter-spacing: -0.2px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--brand-blue);
+        }
+
+        @media (max-width: 640px) {
+            body, .text-body, p, li, .info-text { font-size: 12px; }
+            .text-small, .small-note, .meta, .footnote, .password-copy { font-size: 11px; }
+            .heading-md, .section-title, h3, .card-title { font-size: 13px; }
+            h2 { font-size: 18px; }
+
+            .actions-row {
+                gap: 8px;
+            }
+            .btn-pdf, .btn-copy-all {
+                font-size: 0.85rem;
+                padding: 8px 6px;
+                border-radius: 8px;
+            }
+        }
+
+        /* عناصر التصميم */
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-right: 4px solid #f5a623;
+            padding-right: 12px;
+            margin: 1.2rem 0 0.9rem 0;
+            color: #172337;
+        }
+
+        .section-title:first-of-type {
+            margin-top: 0;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: #f8f9fc;
+            padding: 1rem 1.2rem;
+            border-radius: 24px;
+            margin: 1rem 0;
+            border: 1px solid #e8ecf3;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+        }
+
+        .feature-item span:first-child {
+            font-size: 1.3rem;
+        }
+
+        /* بطاقات الروابط */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin: 1rem 0;
+        }
+
+        .link-card {
+            background: #ffffff;
+            border: 1px solid #e8ecf3;
+            border-radius: 20px;
+            padding: 12px 16px;
+            transition: all 0.2s;
+            box-shadow: 0 1px 2px rgba(23,35,55,0.04);
+        }
+
+        .link-card:hover {
+            border-color: #f5a623;
+            background: #fefcf8;
+        }
+
+        .link-label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #f5a623;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .link-url {
+            font-size: 12px;
+            font-weight: 600;
+            word-break: break-all;
+            direction: ltr;
+            display: inline-block;
+            background: #f0f3f7;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-family: monospace;
+        }
+
+        .link-url a {
+            text-decoration: none;
+            color: #172337;
+            font-weight: 600;
+        }
+
+        .link-url a:hover {
+            text-decoration: underline;
+            color: #f5a623;
+        }
+
+        .admin-pass {
+            background: #2a2a2a0c;
+            gap:10px;
+            padding: 15px 15px;
+            border-radius: 18px;
+            font-family: monospace;
+            font-weight: 600;
+            direction: ltr;
+            text-align: left;
+            margin-top: 8px;
+            direction:rtl; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+        }
+
+        .password-blur {
+            filter: blur(4px);
+            cursor: pointer;
+            transition: filter 0.3s ease;
+            user-select: none;
+        }
+
+        .password-blur.revealed {
+            filter: blur(0);
+            user-select: text;
+        }
+
+        .badge-gold {
+            background: hsl(var(--primary) / 0.1);
+            border-radius: 40px;
+            padding: 3px 10px;
+            font-size: 11px;
+            font-weight: 600;
+            color: hsl(var(--primary));
+        }
+
+        hr {
+            margin: 1.2rem 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(to left, #f5a623, transparent);
+        }
+
+        .price-support {
+            background: #f0f3f7;
+            border-radius: 24px;
+            padding: 1rem 1.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin: 1rem 0 1.2rem;
+        }
+
+        .actions-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 1.8rem;
+            margin-bottom: 0.5rem;
+            align-items: center;
+        }
+
+        .btn-pdf, .btn-copy-all {
+            display: flex;
+            flex: 1;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: hsl(var(--primary));
+            border: none;
+            color: hsl(var(--primary-foreground));
+            font-weight: 800;
+            font-size: 0.95rem;
+            padding: 12px 10px;
+            border-radius: var(--radius, 12px);
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: 'Tajawal', sans-serif;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn-pdf:hover, .btn-copy-all:hover {
+            opacity: 0.9;
+            transform: scale(0.98);
+        }
+
+        .btn-copy-all {
+            background: #ffffff;
+            color: hsl(var(--primary));
+            border: 2px solid hsl(var(--primary));
+        }
+
+        footer {
+            text-align: center;
+            border-top: 1px solid #e8ecf3;
+            padding: 1rem 1.5rem;
+            font-size: 11px;
+            color: #172337;
+            background: #f8f9fc;
+        }
+
+        /* كثافة بصرية محسّنة */
+        .icon-em {
+            font-size: 1.25rem;
+            margin-left: 4px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 0.8rem;
+            }
+            .content-padding {
+                padding: 1.2rem;
+            }
+            .gold-header h1 {
+                font-size: 1.3rem;
+            }
+            .link-url {
+                font-size: 11px;
+            }
+            .section-title {
+                margin: 1rem 0 0.6rem 0;
+            }
+        }
+
+        /* طباعة PDF - الحفاظ على الروابط قابلة للنقر */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .document-card {
+                box-shadow: none;
+                max-width: 100%;
+                border-radius: 0;
+            }
+            .btn-pdf {
+                display: none;
+            }
+            .gold-header {
+                background: #172337;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .link-url a {
+                text-decoration: underline;
+                color: #0000EE;
+            }
+            a {
+                text-decoration: underline;
+            }
+            .admin-pass {
+                background: #eee;
+                border: 1px solid #ccc;
+            }
+        }
+
+        .copy-tip {
+            background: #fef8e7;
+            border-radius: 14px;
+            padding: 6px 10px;
+            font-size: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+            color: #172337;
+        }
+
+        @media (max-width: 480px) {
+            .btn-pdf, .btn-copy-all {
+                gap: 8px;
+                font-size: 0.75rem;
+                padding: 8px 10px;
+                border-radius: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="document-card">
+    <div class="gold-header">
+        <div class="logo-container">
+            <img src="logo.png" alt="شعار الخطيب لوجيستك">
+        </div>
+        <h1>
+            📦 الخطيب لوجيستك 
+            <span>Alkatib Logistics</span>
+            🚀
+        </h1>
+        <div class="sub">منصة استيراد احترافية | بيان تسليم المشروع</div>
+    </div>
+
+    <div class="content-padding">
+        <!-- مقدمة -->
+        <div style="margin-bottom: 0.8rem;">
+            <p style="font-weight: 500;">السادة/<strong> إدارة شركة الخطيب لوجيستك</strong> المحترمين،</p>
+            <p>يسرنا في <strong>مكتب توطين للحلول البرمجية</strong> إعلامكم بإتمام كافة الأعمال التقنية الخاصة بمشروعكم "الخطيب لوجيستك للاستيراد". تم تصميم المنصة لتكون واجهة احترافية تدعم نمو أعمالكم، مع دمج تقنيات حديثة تضمن تجربة مستخدم سلسة وهوية بصرية مطابقة لعلامتكم التجارية.</p>
+        </div>
+
+        <!-- مميزات ذكية -->
+        <div class="section-title">
+            <span>✨</span> <span>أبرز مميزات المنصة</span>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-item"><span>📱🌐</span> <span><strong>موقع ويب متكامل + تطبيق (PWA)</strong> — المنصة قابلة للتثبيت كـ تطبيق ويب تقدمي على أنظمة Android و iOS.</span></div>
+            <div class="feature-item"><span>🧠⚡</span> <span><strong>أنظمة ذكية:</strong> تفعيل آليات طلب المنتجات ووسائل التواصل الذكي مع العملاء.</span></div>
+            <div class="feature-item"><span>🎨🏅</span> <span><strong>الهوية البصرية:</strong> التزام كامل بالهوية الأصلية لمتجر "الخطيب لوجيستك".</span></div>
+        </div>
+
+        <!-- الروابط الرسمية وبيانات الوصول -->
+        <div class="section-title">
+            <span>🔗</span> <span>بيانات الوصول والروابط الرسمية</span>
+        </div>
+
+        <div class="links-container">
+            <!-- رابط رئيسي -->
+            <div class="link-card">
+                <div class="link-label">🌍 الرابط الرسمي (المتجر)</div>
+                <br>
+                <div class="link-url">
+                    <a href="https://alkhatiblogistics.com/" target="_blank" rel="noopener">https://alkhatiblogistics.com/</a>
+                </div>
+            </div>
+
+            <!-- لوحة تحكم الإدارة -->
+            <div class="link-card">
+                <div class="link-label">🛡️ لوحة تحكم الإدارة (Admin Panel)</div>
+                <br>
+                <div class="link-url">
+                    <a href="https://alkhatiblogistics.com/admin77" target="_blank">https://alkhatiblogistics.com/admin77</a>
+                </div>
+                <br>
+                <div class="admin-pass" >
+                    <span style="font-weight:800; font-size:0.7rem; font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; ">🔑 كلمة السر : </span> <span   class="password-blur" id="adminPassword" onclick="this.classList.toggle('revealed')">khatib7798980456@</span> 
+                    <span style="font-size:10px; margin-right:8px;" class="badge-gold">انقر للعرض</span>
+                </div>
+            </div>
+
+            <!-- رابط إضافة المنتجات سريع -->
+            <div class="link-card">
+                <div class="link-label">➕ رابط إضافة المنتجات (سريع)</div>
+                <br>
+                <div class="link-url">
+                    <a href="https://alkhatiblogistics.com/add-product" target="_blank">https://alkhatiblogistics.com/add-product</a>
+                </div>
+                <div class="text-small" style="margin-top: 6px; color:#172337;">✨ إضافة مباشرة وسريعة للمنتجات</div>
+            </div>
+        </div>
+        <!-- رابط بديل احتياطي -->
+        <div class="link-card">
+            <div class="link-label">🔄 رابط احتياطي للموقع</div>
+            <br>
+            <div class="link-url">
+                <a href="https://alkhatiblogistics.com/" target="_blank">https://alkhatiblogistics.com/</a>
+            </div>
+        </div>
+
+        <!-- التكاليف والدعم الفني -->
+        <div class="section-title">
+            <span>💰🛠️</span> <span>التكاليف والدعم الفني</span>
+        </div>
+        <div class="price-support">
+            <div><span class="icon-em">💻</span> <strong>تكلفة التطوير الكلية:</strong> <span style="background:#172337; color:#ffffff; padding:2px 12px; border-radius:40px;">300$</span></div>
+            <div><span class="icon-em">💵</span> <strong>رسوم الاستضافة والدومين:</strong> <span style="background:#172337; color:#f5a623; padding:2px 12px; border-radius:40px;">15$ شهرياً</span></div>
+            <div><span class="icon-em">🧑‍💻</span> <strong>الدعم الفني والصيانة:</strong> مجانية بالكامل <strong>لأول عام</strong> من تاريخ التسليم (تشمل إصلاح أي أعطال برمجية).</div>
+        </div>
+
+        <!-- ختام وتطلعات -->
+        <hr />
+        <p style="font-weight: 500;">نتطلع لأن تكون هذه المنصة ركيزة أساسية في نجاحاتكم القادمة، ونحن مستعدون دائماً لتقديم أي استشارات تقنية إضافية.</p>
+        <div style="margin: 1rem 0 0.5rem 0; background: #f0f3f7; border-radius: 28px; padding: 12px 16px; text-align: center;">
+            <span>📢 مع خالص التحيات،</span><br />
+            <strong style="font-size:13px;">مكتب توطين للحلول البرمجية</strong>
+        </div>
+
+        <!-- أزرار الإجراءات -->
+        <div class="actions-row">
+            <button id="copyAllBtn" class="btn-copy-all">
+                📋 نسخ بيانات الموقع
+            </button>
+            <button id="downloadPdfBtn" class="btn-pdf">
+                📄 تصدير PDF
+            </button>
+        </div>
+        <div class="text-small" style="text-align: center; margin-top: 6px; color:#172337;">
+            ⚡ انقر الزر ← اختر "حفظ باسم PDF" من نافذة الطباعة ← تحصل على ملف PDF بروابط تشعبيّة مباشرة
+        </div>
+    </div>
+    <footer>
+        <div>📅 تم التسليم بتاريخ: 8 أبريل 2026 | جميع الحقوق محفوظة © 2025</div>
+        <div style="margin-top: 6px;">🏢 الخطيب لوجيستك للاستيراد - منصة متكاملة مع تقنيات PWA وذكاء الأعمال</div>
+    </footer>
+</div>
+
+<script>
+    (function() {
+        'use strict';
+
+        // زر تحميل الوثيقة PDF: باستخدام الطباعة الذكية التي تحتفظ بجميع الروابط القابلة للنقر
+        // المستعرضات الحديثة (Chrome, Edge) عند الطباعة كـ PDF تحافظ على الروابط التشعبية.
+        const btn = document.getElementById('downloadPdfBtn');
+        
+        if (btn) {
+            btn.addEventListener('click', function(e) {
+                // قبل فتح الطباعة نضيف كلاس تحسيني للتأكد من إظهار الروابط بشكل كامل
+                // يمكن إضافة توجيه بسيط للمستخدم
+                const originalTitle = document.title;
+                document.title = "الخطيب لوجيستك - بيان تسليم المشروع";
+                
+                // نضيف رسالة إعلام اختيارية لكنها ستظهر في الطباعة لكنها لن تؤثر على الوظيفة
+                // نستخدم window.print لفتح مربع حوار الطباعة حيث يمكن للمستخدم اختيار "Save as PDF"
+                // وبهذه الطريقة كل الروابط المضمنة (href) ستصبح قابلة للنقر في ملف PDF الناتج.
+                window.print();
+                
+                // استعادة العنوان الأصلي (اختياري)
+                setTimeout(() => {
+                    document.title = originalTitle;
+                }, 500);
+            });
+        }
+
+        const copyAllBtn = document.getElementById('copyAllBtn');
+        if (copyAllBtn) {
+            copyAllBtn.addEventListener('click', function(e) {
+                const textToCopy = `بيانات تسليم المنصة - الخطيب لوجيستك
+🌍 الرابط الرسمي: https://alkhatiblogistics.com/
+🔄 الرابط البديل: https://alkhatiblogistics.com/
+🛡️ لوحة الإدارة: https://alkhatiblogistics.com/admin77
+🔑 كلمة السر: khatib7798980456@
+➕ إضافة سريع: https://alkhatiblogistics.com/add-product`;
+                navigator.clipboard.writeText(textToCopy).then(() => {
+                    const origHtml = copyAllBtn.innerHTML;
+                    copyAllBtn.innerHTML = '✅ تم النسخ!';
+                    setTimeout(() => { copyAllBtn.innerHTML = origHtml; }, 2000);
+                });
+            });
+        }
+
+        // إضافة تحسين صغير لنسخ كلمة المرور بسرعة (سهولة استخدام)
+        const passElement = document.querySelector('.admin-pass');
+        if (passElement) {
+            const passText = "khatib7798980456@";
+            const copySpan = document.createElement('span');
+            copySpan.className = 'copy-tip';
+            copySpan.innerHTML = '📋 نسخ كلمة المرور';
+            copySpan.style.marginRight = '12px';
+            copySpan.style.cursor = 'pointer';
+            copySpan.addEventListener('click', (e) => {
+                e.stopPropagation();
+                navigator.clipboard.writeText(passText).then(() => {
+                    copySpan.innerHTML = '✅ تم النسخ!';
+                    setTimeout(() => {
+                        copySpan.innerHTML = '📋 نسخ كلمة المرور';
+                    }, 2000);
+                }).catch(() => {
+                    copySpan.innerHTML = '⚠️ فشل النسخ';
+                    setTimeout(() => {
+                        copySpan.innerHTML = '📋 نسخ كلمة المرور';
+                    }, 1500);
+                });
+            });
+            // نضيف بجانب كلمة السر
+            const passContainer = passElement.querySelector('span[dir="ltr"]');
+            if (passContainer && passContainer.parentNode) {
+                passContainer.parentNode.appendChild(copySpan);
+            } else {
+                passElement.appendChild(copySpan);
+            }
+        }
+
+        // إضافة دعم تلميحات إضافية للروابط للتأكيد على فتحها في تبويب جديد
+        const allLinks = document.querySelectorAll('.link-url a');
+        allLinks.forEach(link => {
+            if (!link.getAttribute('target')) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+            }
+        });
+
+        // تم الاستغناء عن JS لإدارة أحجام الخطوط، يتم استخدام @media in CSS
+
+    })();
+</script>
+ 
+</body>
+</html>
